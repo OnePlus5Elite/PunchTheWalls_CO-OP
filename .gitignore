@@ -1,0 +1,22 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Agent
+.agent/
+
+# Node/Python misc
+node_modules/
+.venv/
+__pycache__/
