@@ -1,0 +1,4 @@
+v3 (2026-12-05)
+Base: com.punchthewalls.game 0.1.0 (versionCode 13)
+Changes: APKAWARD logo texture hidden (transparent), HUD buttons recolored brick ~50% alpha with light icons, button labels removed, app name -> "Punch The Walls".
+Artifact: PunchTheWalls_mod_v3.apk (same as PunchTheWalls_mod.apk)
